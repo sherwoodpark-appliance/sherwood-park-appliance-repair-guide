@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://www.appliancerepairsherwoodpark.com/#business",
+    "name": "Appliance Repair Sherwood Park",
+    "url": "https://www.appliancerepairsherwoodpark.com/",
+    "telephone": "+1-587-800-1380",
+    "email": "info@appliancerepairsherwoodpark.com",
+    "foundingDate": "1996",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "410 Baseline Rd",
+      "addressLocality": "Sherwood Park",
+      "addressRegion": "AB",
+      "postalCode": "T8H 2A7",
+      "addressCountry": "CA"
+    },
+    "areaServed": ["Sherwood Park", "Strathcona County", "Edmonton", "Beaumont", "Ardrossan", "Fort Saskatchewan"],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00"}
+    ],
+    "knowsAbout": ["Refrigerator repair", "Freezer repair", "Washer repair", "Dryer repair", "Dishwasher repair", "Stove and oven repair", "Microwave repair", "Appliance installation", "Commercial appliance repair", "Dryer vent cleaning", "Garburator repair"]
+  }
+  </script>
+{% endblock %}
