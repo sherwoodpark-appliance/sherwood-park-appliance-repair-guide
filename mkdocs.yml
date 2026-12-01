@@ -1,0 +1,43 @@
+site_name: Sherwood Park Appliance Repair Guide
+site_description: >-
+  Free appliance troubleshooting guides for Sherwood Park, Strathcona County and
+  East Edmonton homeowners, from the technicians at Appliance Repair Sherwood Park.
+site_author: Appliance Repair Sherwood Park
+copyright: >-
+  © Appliance Repair Sherwood Park ·
+  <a href="https://www.appliancerepairsherwoodpark.com/">appliancerepairsherwoodpark.com</a> ·
+  (587) 800-1380
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  palette:
+    primary: blue
+    accent: orange
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.tooltips
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Repair Guides:
+      - Refrigerator Not Cooling: repair-guides/refrigerator-not-cooling.md
+      - Washer Not Draining or Spinning: repair-guides/washer-not-draining.md
+      - Dryer Not Heating: repair-guides/dryer-not-heating.md
+      - Dishwasher Not Cleaning or Draining: repair-guides/dishwasher-problems.md
+      - Oven and Stove Problems: repair-guides/oven-stove-problems.md
+      - Freezer Frosting Up: repair-guides/freezer-frost.md
+  - Repair or Replace?: repair-or-replace.md
+  - Brands We Service: brands.md
+  - Service Areas: service-areas.md
+  - FAQ: faq.md
+  - Contact & Booking: contact.md
